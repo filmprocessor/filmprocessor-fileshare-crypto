@@ -1,0 +1,37 @@
+{
+  "name": "@filmprocessor/fileshare-crypto",
+  "version": "0.1.0",
+  "description": "Browser-first AES-256-GCM primitives for zero-knowledge file-transfer links.",
+  "type": "module",
+  "exports": "./src/index.js",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "NOTICE",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "scan": "node scripts/security-scan.js"
+  },
+  "keywords": [
+    "webcrypto",
+    "aes-gcm",
+    "zero-knowledge",
+    "fileshare",
+    "browser"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/filmprocessor/filmprocessor-fileshare-crypto.git"
+  },
+  "bugs": {
+    "url": "https://github.com/filmprocessor/filmprocessor-fileshare-crypto/issues"
+  },
+  "homepage": "https://github.com/filmprocessor/filmprocessor-fileshare-crypto#readme",
+  "engines": {
+    "node": ">=20"
+  }
+}

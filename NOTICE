@@ -1,0 +1,9 @@
+FilmProcessor Fileshare Crypto
+Copyright (c) 2026 Psyché Tropes Limited
+
+This package contains standalone Web Crypto helpers extracted from
+FilmProcessor's Fileshare cryptography layer.
+
+No FilmProcessor upload/download managers, server endpoint configuration,
+credentials, production deployment settings, commercial fonts, or brand assets
+are intentionally included in this package.
