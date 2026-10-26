@@ -1,6 +1,6 @@
 {
   "name": "@filmprocessor/fileshare-crypto",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Browser-first AES-256-GCM primitives for zero-knowledge file-transfer links.",
   "type": "module",
   "exports": "./src/index.js",
@@ -22,7 +22,7 @@
     "fileshare",
     "browser"
   ],
-  "license": "MIT",
+  "license": "Apache-2.0",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/filmprocessor/filmprocessor-fileshare-crypto.git"

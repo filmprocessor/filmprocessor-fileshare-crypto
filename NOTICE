@@ -7,3 +7,6 @@ FilmProcessor's Fileshare cryptography layer.
 No FilmProcessor upload/download managers, server endpoint configuration,
 credentials, production deployment settings, commercial fonts, or brand assets
 are intentionally included in this package.
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+Original source: https://github.com/filmprocessor/filmprocessor-fileshare-crypto
