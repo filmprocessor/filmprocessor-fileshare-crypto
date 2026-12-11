@@ -3,7 +3,13 @@
   "version": "0.2.0",
   "description": "Browser-first AES-256-GCM primitives for zero-knowledge file-transfer links.",
   "type": "module",
-  "exports": "./src/index.js",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "types": "./src/index.d.ts",
   "files": [
     "src",
     "README.md",
@@ -13,7 +19,10 @@
   ],
   "scripts": {
     "test": "node --test",
-    "scan": "node scripts/security-scan.js"
+    "scan": "node scripts/security-scan.js",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "keywords": [
     "webcrypto",
@@ -33,5 +42,12 @@
   "homepage": "https://github.com/filmprocessor/filmprocessor-fileshare-crypto#readme",
   "engines": {
     "node": ">=20"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.5",
+    "eslint": "9.39.5",
+    "globals": "16.5.0",
+    "prettier": "3.10.2",
+    "typescript": "5.9.3"
   }
 }
